@@ -1,4 +1,4 @@
-# 🩺 Med-Summarize
+# 🩺 Med-Summarise
 
 ![Python](https://img.shields.io/badge/Python-3.9%2B-blue?logo=python)
 ![Node.js](https://img.shields.io/badge/Node.js-16%2B-green?logo=node.js)
@@ -7,7 +7,6 @@
 ![License](https://img.shields.io/badge/License-MIT-orange.svg)
 ![Build](https://img.shields.io/badge/Build-Passing-brightgreen)
 
-*A project by **Team Starks** for the **HackLLM Medical Summarization Challenge***
 
 Med-Summarize is a web application designed to **bridge the medical communication gap**.
 It processes complex medical Question-Answer (Q\&A) texts and generates **two distinct audience-specific summaries**:
